@@ -1,25 +1,25 @@
 {
   "title": "Windsor",
   "type": "bikehfxstats-site",
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "counter_id": "windsor",
   "active": true,
   "location": "Both sides of Windsor St just north of Edinburgh St",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "last_non_zero_seen": "2026-11-24",
-  "total_year": 23200,
-  "total_all_time": 195500,
+  "total_year": 23237,
+  "total_all_time": 195537,
   "recent_day": {
-    "label": "Nov 28",
-    "count": 30
+    "label": "Nov 29",
+    "count": 37
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 367
+    "count": 355
   },
   "month_to_date": {
     "label": "Nov to date",
-    "count": 1922
+    "count": 1959
   },
   "top_days": [
     {
@@ -190,14 +190,14 @@
   }
 }
 
-Data through 2026-11-28.
+Data through 2026-11-29.
 
 ## Summary
 
-- Total in 2026: 23200
-- Total all-time: 195500
+- Total in 2026: 23237
+- Total all-time: 195537
 - Active: true
-- Last seen: 2026-11-29
+- Last seen: 2026-11-30
 - Last non-zero count: 2026-11-24
 - Location: Both sides of Windsor St just north of Edinburgh St
 
