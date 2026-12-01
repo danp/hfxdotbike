@@ -1,25 +1,25 @@
 {
   "title": "South Park",
   "type": "bikehfxstats-site",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "counter_id": "south-park",
   "active": true,
   "location": "Both sides of South Park St just south of Spring Garden Rd",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "last_non_zero_seen": "2026-01-17",
-  "total_year": 67082,
-  "total_all_time": 589448,
+  "total_year": 67211,
+  "total_all_time": 589577,
   "recent_day": {
-    "label": "Nov 29",
-    "count": 80
+    "label": "Nov 30",
+    "count": 129
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 941
+    "count": 1000
   },
   "month_to_date": {
     "label": "Nov to date",
-    "count": 4629
+    "count": 4758
   },
   "top_days": [
     {
@@ -195,14 +195,14 @@
   }
 }
 
-Data through 2026-11-29.
+Data through 2026-11-30.
 
 ## Summary
 
-- Total in 2026: 67082
-- Total all-time: 589448
+- Total in 2026: 67211
+- Total all-time: 589577
 - Active: true
-- Last seen: 2026-11-30
+- Last seen: 2026-12-01
 - Last non-zero count: 2026-01-17
 - Location: Both sides of South Park St just south of Spring Garden Rd
 
