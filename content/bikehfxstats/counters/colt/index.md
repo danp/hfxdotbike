@@ -1,7 +1,7 @@
 {
   "title": "Chain of Lakes Trail",
   "type": "bikehfxstats-site",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "counter_id": "colt",
   "short_name": "COLT",
   "active": true,
@@ -11,7 +11,7 @@
   "total_year": 42982,
   "total_all_time": 162032,
   "recent_day": {
-    "label": "Nov 30",
+    "label": "Dec 1",
     "count": 0
   },
   "recent_seven_days": {
@@ -19,7 +19,7 @@
     "count": 0
   },
   "month_to_date": {
-    "label": "Nov to date",
+    "label": "Dec to date",
     "count": 0
   },
   "top_days": [
@@ -176,7 +176,7 @@
   }
 }
 
-Data through 2026-11-30.
+Data through 2026-12-01.
 
 ## Summary
 

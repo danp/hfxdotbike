@@ -1,25 +1,25 @@
 {
   "title": "Vernon",
   "type": "bikehfxstats-site",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "counter_id": "vernon",
   "active": true,
   "location": "Vernon St just north of Julibee Rd",
-  "last_seen": "2026-12-01",
-  "last_non_zero_seen": "2026-11-30",
-  "total_year": 65246,
-  "total_all_time": 521823,
+  "last_seen": "2026-12-02",
+  "last_non_zero_seen": "2026-12-01",
+  "total_year": 65623,
+  "total_all_time": 522200,
   "recent_day": {
-    "label": "Nov 30",
-    "count": 324
+    "label": "Dec 1",
+    "count": 377
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 2013
+    "count": 1973
   },
   "month_to_date": {
-    "label": "Nov to date",
-    "count": 9308
+    "label": "Dec to date",
+    "count": 377
   },
   "top_days": [
     {
@@ -190,15 +190,15 @@
   }
 }
 
-Data through 2026-11-30.
+Data through 2026-12-01.
 
 ## Summary
 
-- Total in 2026: 65246
-- Total all-time: 521823
+- Total in 2026: 65623
+- Total all-time: 522200
 - Active: true
-- Last seen: 2026-12-01
-- Last non-zero count: 2026-11-30
+- Last seen: 2026-12-02
+- Last non-zero count: 2026-12-01
 - Location: Vernon St just north of Julibee Rd
 
 ## Yearly Totals
