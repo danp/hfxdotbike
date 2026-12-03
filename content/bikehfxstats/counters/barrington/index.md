@@ -1,7 +1,7 @@
 {
   "title": "Barrington",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "counter_id": "barrington",
   "active": true,
   "location": "Just south of North St",
@@ -10,12 +10,12 @@
   "total_year": 33969,
   "total_all_time": 148857,
   "recent_day": {
-    "label": "Dec 1",
+    "label": "Dec 2",
     "count": 0
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 570
+    "count": 419
   },
   "month_to_date": {
     "label": "Dec to date",
@@ -175,7 +175,7 @@
   }
 }
 
-Data through 2026-12-01.
+Data through 2026-12-02.
 
 ## Summary
 
