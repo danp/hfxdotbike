@@ -1,8 +1,10 @@
 ---
-type: "kidical-mass/rides"
-title: "Winter Social, Saturday December 5th 2026, 2:00-4:00pm"
+type: "kidical-mass/redirect"
+redirect_url: /kidical-mass/rides/2026/ride-dec-6/
+title: "Winter Social, Saturday December 6th 2026, 2:00-4:00pm"
 date: 2025-02-18T22:23:00-03:00
-ride_date: 2026-12-05T14:00:00-03:00
+ride_date: 2026-12-06T14:00:00-03:00
+skip:
 descriptions:
 - "Winter Social & Tree by bike"
 ---
@@ -16,7 +18,6 @@ Family cycling playground meet-up and Tree By Bike!
 * Optional: around 3:00pm, we'll ride across the Common to the [Good Robot Christmas tree lot](https://goodrobotbrewing.ca/events/christmas-tree-lot-good-robot-commons-2026-12-05/) to select Christmas trees for [transporting home by bike](https://momentummag.com/bike-christmas-tree/).
 * We’ll provide hot chocolate & snacks at the playground
 * If we need to cancel due to weather conditions, we will post a notice on this website by 10:00am. 
-* The rain date is Sunday December 6.
 * Please help protect our community from illnesses such as COVID-19. Our rides and activities take place entirely outdoors, but we share outdoor public space with many others. Mask-wearing is welcomed. Please stay home if you feel unwell or have any symptoms of illness.
 
 Additional Details:
