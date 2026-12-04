@@ -1,26 +1,26 @@
 {
   "title": "Dutch Village Road",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "counter_id": "dutch-village",
   "short_name": "DVR",
   "active": true,
   "location": "Dutch Village Road at Civic 3400",
-  "last_seen": "2026-12-03",
-  "last_non_zero_seen": "2026-12-02",
-  "total_year": 27491,
-  "total_all_time": 27491,
+  "last_seen": "2026-12-04",
+  "last_non_zero_seen": "2026-12-03",
+  "total_year": 27556,
+  "total_all_time": 27556,
   "recent_day": {
-    "label": "Dec 2",
-    "count": 70
+    "label": "Dec 3",
+    "count": 65
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 485
+    "count": 491
   },
   "month_to_date": {
     "label": "Dec to date",
-    "count": 147
+    "count": 212
   },
   "top_days": [
     {
@@ -161,15 +161,15 @@
   }
 }
 
-Data through 2026-12-02.
+Data through 2026-12-03.
 
 ## Summary
 
-- Total in 2026: 27491
-- Total all-time: 27491
+- Total in 2026: 27556
+- Total all-time: 27556
 - Active: true
-- Last seen: 2026-12-03
-- Last non-zero count: 2026-12-02
+- Last seen: 2026-12-04
+- Last non-zero count: 2026-12-03
 - Location: Dutch Village Road at Civic 3400
 
 ## Yearly Totals
