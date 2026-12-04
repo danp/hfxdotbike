@@ -1,7 +1,7 @@
 {
   "title": "Lower Water",
   "type": "bikehfxstats-site",
-  "as_of": "2026-11-06",
+  "as_of": "2026-12-02",
   "counter_id": "lower-water",
   "short_name": "Lwr Water",
   "active": true,
@@ -11,7 +11,7 @@
   "total_year": 673,
   "total_all_time": 60618,
   "recent_day": {
-    "label": "Nov 6",
+    "label": "Dec 2",
     "count": 0
   },
   "recent_seven_days": {
@@ -19,7 +19,7 @@
     "count": 0
   },
   "month_to_date": {
-    "label": "Nov to date",
+    "label": "Dec to date",
     "count": 0
   },
   "top_days": [
@@ -176,7 +176,7 @@
   }
 }
 
-Data through 2026-11-06.
+Data through 2026-12-02.
 
 ## Summary
 
