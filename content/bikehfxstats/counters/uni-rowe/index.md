@@ -1,14 +1,14 @@
 {
   "title": "Uni Rowe",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "counter_id": "uni-rowe",
   "location": "University Ave between Henry St and Seymour St",
   "last_seen": "2018-11-15",
   "last_non_zero_seen": "2018-11-15",
   "total_all_time": 30512,
   "recent_day": {
-    "label": "Dec 3",
+    "label": "Dec 4",
     "count": 0
   },
   "recent_seven_days": {
@@ -163,7 +163,7 @@
   }
 }
 
-Data through 2026-12-03.
+Data through 2026-12-04.
 
 ## Summary
 

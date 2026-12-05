@@ -1,25 +1,25 @@
 {
   "title": "Hollis",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "counter_id": "hollis",
   "active": true,
   "location": "Hollis St just south of George St",
-  "last_seen": "2026-12-04",
-  "last_non_zero_seen": "2026-12-03",
-  "total_year": 39733,
-  "total_all_time": 203303,
+  "last_seen": "2026-12-05",
+  "last_non_zero_seen": "2026-12-05",
+  "total_year": 39807,
+  "total_all_time": 203377,
   "recent_day": {
-    "label": "Dec 3",
-    "count": 107
+    "label": "Dec 4",
+    "count": 74
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 484
+    "count": 514
   },
   "month_to_date": {
     "label": "Dec to date",
-    "count": 285
+    "count": 359
   },
   "top_days": [
     {
@@ -190,15 +190,15 @@
   }
 }
 
-Data through 2026-12-03.
+Data through 2026-12-04.
 
 ## Summary
 
-- Total in 2026: 39733
-- Total all-time: 203303
+- Total in 2026: 39807
+- Total all-time: 203377
 - Active: true
-- Last seen: 2026-12-04
-- Last non-zero count: 2026-12-03
+- Last seen: 2026-12-05
+- Last non-zero count: 2026-12-05
 - Location: Hollis St just south of George St
 
 ## Yearly Totals
