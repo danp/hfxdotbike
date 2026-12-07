@@ -1,26 +1,26 @@
 {
   "title": "Macdonald Bridge Bikeway",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "counter_id": "macdonald-bridge2",
   "short_name": "Bridge",
   "active": true,
   "location": "On the Dartmouth side of the bridge bikeway",
-  "last_seen": "2026-12-06",
-  "last_non_zero_seen": "2026-12-05",
-  "total_year": 115060,
-  "total_all_time": 125251,
+  "last_seen": "2026-12-07",
+  "last_non_zero_seen": "2026-12-06",
+  "total_year": 115123,
+  "total_all_time": 125314,
   "recent_day": {
-    "label": "Dec 5",
-    "count": 41
+    "label": "Dec 6",
+    "count": 63
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 1875
+    "count": 1779
   },
   "month_to_date": {
     "label": "Dec to date",
-    "count": 1440
+    "count": 1503
   },
   "top_days": [
     {
@@ -166,15 +166,15 @@
   }
 }
 
-Data through 2026-12-05.
+Data through 2026-12-06.
 
 ## Summary
 
-- Total in 2026: 115060
-- Total all-time: 125251
+- Total in 2026: 115123
+- Total all-time: 125314
 - Active: true
-- Last seen: 2026-12-06
-- Last non-zero count: 2026-12-05
+- Last seen: 2026-12-07
+- Last non-zero count: 2026-12-06
 - Location: On the Dartmouth side of the bridge bikeway
 
 ## Yearly Totals
