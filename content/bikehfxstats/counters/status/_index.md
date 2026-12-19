@@ -1,7 +1,7 @@
 {
   "title": "Counter Status",
   "type": "bikehfxstats-status",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "recent_day": {
     "label": "",
     "count": 0
@@ -21,7 +21,7 @@
       "counter_url": "../lower-water/",
       "problem": "No data",
       "since": "2026-02-28",
-      "age_days": 292
+      "age_days": 293
     },
     {
       "status": "red",
@@ -29,7 +29,7 @@
       "counter_url": "../colt/",
       "problem": "No data",
       "since": "2026-10-25",
-      "age_days": 53
+      "age_days": 54
     },
     {
       "status": "red",
@@ -37,7 +37,15 @@
       "counter_url": "../gottingen/",
       "problem": "No data",
       "since": "2026-11-21",
-      "age_days": 26
+      "age_days": 27
+    },
+    {
+      "status": "red",
+      "counter": "Barrington",
+      "counter_url": "../barrington/",
+      "problem": "No positive counts",
+      "since": "2026-12-17",
+      "age_days": 1
     },
     {
       "status": "yellow",
@@ -45,22 +53,14 @@
       "counter_url": "../south-park/",
       "problem": "No positive northbound counts",
       "since": "2026-01-17",
-      "age_days": 334
+      "age_days": 335
     },
     {
       "status": "green",
       "counter": "Almon",
       "counter_url": "../almon/",
       "problem": "OK",
-      "since": "2026-12-18",
-      "age_days": 0
-    },
-    {
-      "status": "green",
-      "counter": "Barrington",
-      "counter_url": "../barrington/",
-      "problem": "OK",
-      "since": "2026-12-18",
+      "since": "2026-12-19",
       "age_days": 0
     },
     {
@@ -68,7 +68,7 @@
       "counter": "Dartmouth Cove",
       "counter_url": "../dartmouth-waterfront-c/",
       "problem": "OK",
-      "since": "2026-12-18",
+      "since": "2026-12-19",
       "age_days": 0
     },
     {
@@ -76,7 +76,7 @@
       "counter": "Dutch Village Road",
       "counter_url": "../dutch-village/",
       "problem": "OK",
-      "since": "2026-12-18",
+      "since": "2026-12-19",
       "age_days": 0
     },
     {
@@ -84,7 +84,7 @@
       "counter": "Hollis",
       "counter_url": "../hollis/",
       "problem": "OK",
-      "since": "2026-12-18",
+      "since": "2026-12-19",
       "age_days": 0
     },
     {
@@ -92,7 +92,7 @@
       "counter": "Macdonald Bridge Bikeway",
       "counter_url": "../macdonald-bridge2/",
       "problem": "OK",
-      "since": "2026-12-18",
+      "since": "2026-12-19",
       "age_days": 0
     },
     {
@@ -100,7 +100,7 @@
       "counter": "Vernon",
       "counter_url": "../vernon/",
       "problem": "OK",
-      "since": "2026-12-18",
+      "since": "2026-12-19",
       "age_days": 0
     },
     {
@@ -108,10 +108,10 @@
       "counter": "Windsor",
       "counter_url": "../windsor/",
       "problem": "OK",
-      "since": "2026-12-18",
+      "since": "2026-12-19",
       "age_days": 0
     }
   ]
 }
 
-Active counter status generated through 2026-12-17.
+Active counter status generated through 2026-12-18.
