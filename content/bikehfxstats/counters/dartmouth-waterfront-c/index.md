@@ -1,26 +1,26 @@
 {
   "title": "Dartmouth Cove",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "counter_id": "dartmouth-waterfront-c",
   "short_name": "Dart Cove",
   "active": true,
   "location": "Just before the Old Ferry Rd railway crossing when traveling southbound",
-  "last_seen": "2026-12-24",
-  "last_non_zero_seen": "2026-12-23",
-  "total_year": 21868,
-  "total_all_time": 201008,
+  "last_seen": "2026-12-25",
+  "last_non_zero_seen": "2026-12-24",
+  "total_year": 21893,
+  "total_all_time": 201033,
   "recent_day": {
-    "label": "Dec 23",
-    "count": 33
+    "label": "Dec 24",
+    "count": 25
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 281
+    "count": 250
   },
   "month_to_date": {
     "label": "Dec to date",
-    "count": 1102
+    "count": 1127
   },
   "top_days": [
     {
@@ -186,15 +186,15 @@
   }
 }
 
-Data through 2026-12-23.
+Data through 2026-12-24.
 
 ## Summary
 
-- Total in 2026: 21868
-- Total all-time: 201008
+- Total in 2026: 21893
+- Total all-time: 201033
 - Active: true
-- Last seen: 2026-12-24
-- Last non-zero count: 2026-12-23
+- Last seen: 2026-12-25
+- Last non-zero count: 2026-12-24
 - Location: Just before the Old Ferry Rd railway crossing when traveling southbound
 
 ## Yearly Totals
