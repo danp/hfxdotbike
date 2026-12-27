@@ -1,25 +1,25 @@
 {
   "title": "Almon",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "counter_id": "almon",
   "active": true,
   "location": "Both sides of Almon St at the western edge of Richmond Yards",
-  "last_seen": "2026-12-26",
-  "last_non_zero_seen": "2026-12-25",
-  "total_year": 69810,
-  "total_all_time": 121506,
+  "last_seen": "2026-12-27",
+  "last_non_zero_seen": "2026-12-26",
+  "total_year": 69852,
+  "total_all_time": 121548,
   "recent_day": {
-    "label": "Dec 25",
-    "count": 3
+    "label": "Dec 26",
+    "count": 42
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 339
+    "count": 278
   },
   "month_to_date": {
     "label": "Dec to date",
-    "count": 2865
+    "count": 2907
   },
   "top_days": [
     {
@@ -165,15 +165,15 @@
   }
 }
 
-Data through 2026-12-25.
+Data through 2026-12-26.
 
 ## Summary
 
-- Total in 2026: 69810
-- Total all-time: 121506
+- Total in 2026: 69852
+- Total all-time: 121548
 - Active: true
-- Last seen: 2026-12-26
-- Last non-zero count: 2026-12-25
+- Last seen: 2026-12-27
+- Last non-zero count: 2026-12-26
 - Location: Both sides of Almon St at the western edge of Richmond Yards
 
 ## Yearly Totals
