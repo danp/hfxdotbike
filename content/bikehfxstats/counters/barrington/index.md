@@ -1,25 +1,25 @@
 {
   "title": "Barrington",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "counter_id": "barrington",
   "active": true,
   "location": "Just south of North St",
-  "last_seen": "2026-12-25",
-  "last_non_zero_seen": "2026-12-24",
-  "total_year": 36016,
-  "total_all_time": 150904,
+  "last_seen": "2026-12-29",
+  "last_non_zero_seen": "2026-12-29",
+  "total_year": 36090,
+  "total_all_time": 150978,
   "recent_day": {
-    "label": "Dec 27",
-    "count": 0
+    "label": "Dec 28",
+    "count": 14
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 167
+    "count": 203
   },
   "month_to_date": {
     "label": "Dec to date",
-    "count": 2047
+    "count": 2121
   },
   "top_days": [
     {
@@ -175,15 +175,15 @@
   }
 }
 
-Data through 2026-12-27.
+Data through 2026-12-28.
 
 ## Summary
 
-- Total in 2026: 36016
-- Total all-time: 150904
+- Total in 2026: 36090
+- Total all-time: 150978
 - Active: true
-- Last seen: 2026-12-25
-- Last non-zero count: 2026-12-24
+- Last seen: 2026-12-29
+- Last non-zero count: 2026-12-29
 - Location: Just south of North St
 
 ## Yearly Totals

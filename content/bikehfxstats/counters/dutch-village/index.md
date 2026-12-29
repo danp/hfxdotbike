@@ -1,28 +1,32 @@
 {
   "title": "Dutch Village Road",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "counter_id": "dutch-village",
   "short_name": "DVR",
   "active": true,
   "location": "Dutch Village Road at Civic 3400",
-  "last_seen": "2026-12-28",
-  "last_non_zero_seen": "2026-12-27",
-  "total_year": 28461,
-  "total_all_time": 28461,
+  "last_seen": "2026-12-29",
+  "last_non_zero_seen": "2026-12-28",
+  "total_year": 28478,
+  "total_all_time": 28478,
   "recent_day": {
-    "label": "Dec 27",
-    "count": 32
+    "label": "Dec 28",
+    "count": 17
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 184
+    "count": 185
   },
   "month_to_date": {
     "label": "Dec to date",
-    "count": 1117
+    "count": 1134
   },
   "top_days": [
+    {
+      "label": "2026-12-29",
+      "count": 291
+    },
     {
       "label": "2026-11-07",
       "count": 219
@@ -57,10 +61,6 @@
     },
     {
       "label": "2026-09-11",
-      "count": 174
-    },
-    {
-      "label": "2026-09-09",
       "count": 174
     }
   ],
@@ -141,7 +141,7 @@
     },
     {
       "label": "2026-12",
-      "count": 1122
+      "count": 1428
     },
     {
       "label": "2026-03",
@@ -161,15 +161,15 @@
   }
 }
 
-Data through 2026-12-27.
+Data through 2026-12-28.
 
 ## Summary
 
-- Total in 2026: 28461
-- Total all-time: 28461
+- Total in 2026: 28478
+- Total all-time: 28478
 - Active: true
-- Last seen: 2026-12-28
-- Last non-zero count: 2026-12-27
+- Last seen: 2026-12-29
+- Last non-zero count: 2026-12-28
 - Location: Dutch Village Road at Civic 3400
 
 ## Yearly Totals
@@ -188,6 +188,7 @@ Data through 2026-12-27.
 
 | Day | Count |
 |---|---:|
+| 2026-12-29 | 291 |
 | 2026-11-07 | 219 |
 | 2026-06-09 | 216 |
 | 2026-07-21 | 204 |
@@ -197,7 +198,6 @@ Data through 2026-12-27.
 | 2026-07-29 | 177 |
 | 2026-07-09 | 177 |
 | 2026-09-11 | 174 |
-| 2026-09-09 | 174 |
 
 ## Top Weeks
 
@@ -226,5 +226,5 @@ Data through 2026-12-27.
 | 2026-10 | 2953 |
 | 2026-11 | 2298 |
 | 2026-04 | 1979 |
-| 2026-12 | 1122 |
+| 2026-12 | 1428 |
 | 2026-03 | 1101 |
