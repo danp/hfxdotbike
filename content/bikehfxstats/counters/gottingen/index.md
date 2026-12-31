@@ -1,16 +1,16 @@
 {
   "title": "Gottingen",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "counter_id": "gottingen",
   "active": true,
   "location": "Near south end of Gottingen",
-  "last_seen": "2026-11-21",
-  "last_non_zero_seen": "2026-11-21",
-  "total_year": 40878,
-  "total_all_time": 147505,
+  "last_seen": "2026-11-30",
+  "last_non_zero_seen": "2026-11-30",
+  "total_year": 41942,
+  "total_all_time": 148569,
   "recent_day": {
-    "label": "Dec 29",
+    "label": "Dec 30",
     "count": 0
   },
   "recent_seven_days": {
@@ -175,15 +175,15 @@
   }
 }
 
-Data through 2026-12-29.
+Data through 2026-12-30.
 
 ## Summary
 
-- Total in 2026: 40878
-- Total all-time: 147505
+- Total in 2026: 41942
+- Total all-time: 148569
 - Active: true
-- Last seen: 2026-11-21
-- Last non-zero count: 2026-11-21
+- Last seen: 2026-11-30
+- Last non-zero count: 2026-11-30
 - Location: Near south end of Gottingen
 
 ## Yearly Totals
