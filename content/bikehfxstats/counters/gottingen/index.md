@@ -1,7 +1,7 @@
 {
   "title": "Gottingen",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "counter_id": "gottingen",
   "active": true,
   "location": "Near south end of Gottingen",
@@ -10,7 +10,7 @@
   "total_year": 41942,
   "total_all_time": 148569,
   "recent_day": {
-    "label": "Dec 30",
+    "label": "Dec 31",
     "count": 0
   },
   "recent_seven_days": {
@@ -175,7 +175,7 @@
   }
 }
 
-Data through 2026-12-30.
+Data through 2026-12-31.
 
 ## Summary
 
