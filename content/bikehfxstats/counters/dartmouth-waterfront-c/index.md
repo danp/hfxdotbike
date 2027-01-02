@@ -1,26 +1,26 @@
 {
   "title": "Dartmouth Cove",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "counter_id": "dartmouth-waterfront-c",
   "short_name": "Dart Cove",
   "active": true,
   "location": "Just before the Old Ferry Rd railway crossing when traveling southbound",
-  "last_seen": "2027-01-01",
-  "last_non_zero_seen": "2026-12-31",
-  "total_year": 22089,
-  "total_all_time": 201229,
+  "last_seen": "2027-01-02",
+  "last_non_zero_seen": "2027-01-01",
+  "total_year": 32,
+  "total_all_time": 201261,
   "recent_day": {
-    "label": "Dec 31",
-    "count": 27
+    "label": "Jan 1",
+    "count": 32
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 196
+    "count": 228
   },
   "month_to_date": {
-    "label": "Dec to date",
-    "count": 1323
+    "label": "Jan to date",
+    "count": 32
   },
   "top_days": [
     {
@@ -150,6 +150,10 @@
   ],
   "year_heatmaps": [
     {
+      "year": 2027,
+      "filename": "heatmap-2027.png"
+    },
+    {
       "year": 2026,
       "filename": "heatmap-2026.png"
     },
@@ -182,19 +186,20 @@
     "year_heatmap_2024": "heatmap-2024.png",
     "year_heatmap_2025": "heatmap-2025.png",
     "year_heatmap_2026": "heatmap-2026.png",
+    "year_heatmap_2027": "heatmap-2027.png",
     "yearly_totals": "count-by-year.png"
   }
 }
 
-Data through 2026-12-31.
+Data through 2027-01-01.
 
 ## Summary
 
-- Total in 2026: 22089
-- Total all-time: 201229
+- Total in 2027: 32
+- Total all-time: 201261
 - Active: true
-- Last seen: 2027-01-01
-- Last non-zero count: 2026-12-31
+- Last seen: 2027-01-02
+- Last non-zero count: 2027-01-01
 - Location: Just before the Old Ferry Rd railway crossing when traveling southbound
 
 ## Yearly Totals
@@ -204,6 +209,10 @@ Data through 2026-12-31.
 ## Recent Weekly Trend
 
 ![Recent weekly trend](count-by-week-recent-years.png)
+
+## 2027 Daily Heatmap
+
+![2027 daily heatmap](heatmap-2027.png)
 
 ## 2026 Daily Heatmap
 

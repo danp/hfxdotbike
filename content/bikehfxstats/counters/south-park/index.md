@@ -1,25 +1,25 @@
 {
   "title": "South Park",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "counter_id": "south-park",
   "active": true,
   "location": "Both sides of South Park St just south of Spring Garden Rd",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "last_non_zero_seen": "2026-01-17",
-  "total_year": 69849,
-  "total_all_time": 592215,
+  "total_year": 40,
+  "total_all_time": 592255,
   "recent_day": {
-    "label": "Dec 31",
-    "count": 44
+    "label": "Jan 1",
+    "count": 40
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 288
+    "count": 322
   },
   "month_to_date": {
-    "label": "Dec to date",
-    "count": 2638
+    "label": "Jan to date",
+    "count": 40
   },
   "top_days": [
     {
@@ -149,6 +149,10 @@
   ],
   "year_heatmaps": [
     {
+      "year": 2027,
+      "filename": "heatmap-2027.png"
+    },
+    {
       "year": 2026,
       "filename": "heatmap-2026.png"
     },
@@ -191,18 +195,19 @@
     "year_heatmap_2024": "heatmap-2024.png",
     "year_heatmap_2025": "heatmap-2025.png",
     "year_heatmap_2026": "heatmap-2026.png",
+    "year_heatmap_2027": "heatmap-2027.png",
     "yearly_totals": "count-by-year.png"
   }
 }
 
-Data through 2026-12-31.
+Data through 2027-01-01.
 
 ## Summary
 
-- Total in 2026: 69849
-- Total all-time: 592215
+- Total in 2027: 40
+- Total all-time: 592255
 - Active: true
-- Last seen: 2027-01-01
+- Last seen: 2027-01-02
 - Last non-zero count: 2026-01-17
 - Location: Both sides of South Park St just south of Spring Garden Rd
 
@@ -213,6 +218,10 @@ Data through 2026-12-31.
 ## Recent Weekly Trend
 
 ![Recent weekly trend](count-by-week-recent-years.png)
+
+## 2027 Daily Heatmap
+
+![2027 daily heatmap](heatmap-2027.png)
 
 ## 2026 Daily Heatmap
 

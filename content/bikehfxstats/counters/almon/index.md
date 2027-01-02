@@ -1,25 +1,25 @@
 {
   "title": "Almon",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "counter_id": "almon",
   "active": true,
   "location": "Both sides of Almon St at the western edge of Richmond Yards",
-  "last_seen": "2027-01-01",
-  "last_non_zero_seen": "2026-12-31",
-  "total_year": 70135,
-  "total_all_time": 121831,
+  "last_seen": "2027-01-02",
+  "last_non_zero_seen": "2027-01-01",
+  "total_year": 42,
+  "total_all_time": 121873,
   "recent_day": {
-    "label": "Dec 31",
-    "count": 67
+    "label": "Jan 1",
+    "count": 42
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 328
+    "count": 367
   },
   "month_to_date": {
-    "label": "Dec to date",
-    "count": 3190
+    "label": "Jan to date",
+    "count": 42
   },
   "top_days": [
     {
@@ -149,6 +149,10 @@
   ],
   "year_heatmaps": [
     {
+      "year": 2027,
+      "filename": "heatmap-2027.png"
+    },
+    {
       "year": 2026,
       "filename": "heatmap-2026.png"
     },
@@ -161,19 +165,20 @@
     "recent_weekly": "count-by-week-recent-years.png",
     "year_heatmap_2025": "heatmap-2025.png",
     "year_heatmap_2026": "heatmap-2026.png",
+    "year_heatmap_2027": "heatmap-2027.png",
     "yearly_totals": "count-by-year.png"
   }
 }
 
-Data through 2026-12-31.
+Data through 2027-01-01.
 
 ## Summary
 
-- Total in 2026: 70135
-- Total all-time: 121831
+- Total in 2027: 42
+- Total all-time: 121873
 - Active: true
-- Last seen: 2027-01-01
-- Last non-zero count: 2026-12-31
+- Last seen: 2027-01-02
+- Last non-zero count: 2027-01-01
 - Location: Both sides of Almon St at the western edge of Richmond Yards
 
 ## Yearly Totals
@@ -183,6 +188,10 @@ Data through 2026-12-31.
 ## Recent Weekly Trend
 
 ![Recent weekly trend](count-by-week-recent-years.png)
+
+## 2027 Daily Heatmap
+
+![2027 daily heatmap](heatmap-2027.png)
 
 ## 2026 Daily Heatmap
 

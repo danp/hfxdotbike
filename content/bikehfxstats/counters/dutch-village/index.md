@@ -1,26 +1,26 @@
 {
   "title": "Dutch Village Road",
   "type": "bikehfxstats-site",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "counter_id": "dutch-village",
   "short_name": "DVR",
   "active": true,
   "location": "Dutch Village Road at Civic 3400",
-  "last_seen": "2027-01-01",
-  "last_non_zero_seen": "2026-12-31",
-  "total_year": 28918,
-  "total_all_time": 28918,
+  "last_seen": "2027-01-02",
+  "last_non_zero_seen": "2027-01-01",
+  "total_year": 21,
+  "total_all_time": 28939,
   "recent_day": {
-    "label": "Dec 31",
-    "count": 28
+    "label": "Jan 1",
+    "count": 21
   },
   "recent_seven_days": {
     "label": "Trailing 7 days",
-    "count": 550
+    "count": 526
   },
   "month_to_date": {
-    "label": "Dec to date",
-    "count": 1574
+    "label": "Jan to date",
+    "count": 21
   },
   "top_days": [
     {
@@ -150,6 +150,10 @@
   ],
   "year_heatmaps": [
     {
+      "year": 2027,
+      "filename": "heatmap-2027.png"
+    },
+    {
       "year": 2026,
       "filename": "heatmap-2026.png"
     }
@@ -157,19 +161,20 @@
   "charts": {
     "recent_weekly": "count-by-week-recent-years.png",
     "year_heatmap_2026": "heatmap-2026.png",
+    "year_heatmap_2027": "heatmap-2027.png",
     "yearly_totals": "count-by-year.png"
   }
 }
 
-Data through 2026-12-31.
+Data through 2027-01-01.
 
 ## Summary
 
-- Total in 2026: 28918
-- Total all-time: 28918
+- Total in 2027: 21
+- Total all-time: 28939
 - Active: true
-- Last seen: 2027-01-01
-- Last non-zero count: 2026-12-31
+- Last seen: 2027-01-02
+- Last non-zero count: 2027-01-01
 - Location: Dutch Village Road at Civic 3400
 
 ## Yearly Totals
@@ -179,6 +184,10 @@ Data through 2026-12-31.
 ## Recent Weekly Trend
 
 ![Recent weekly trend](count-by-week-recent-years.png)
+
+## 2027 Daily Heatmap
+
+![2027 daily heatmap](heatmap-2027.png)
 
 ## 2026 Daily Heatmap
 
